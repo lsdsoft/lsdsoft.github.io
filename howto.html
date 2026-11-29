@@ -187,14 +187,20 @@
                 <h4>Add to Whitelist Icon</h4>
                 <p>Tapping this button next to a screened number immediately adds it to the Whitelist. Calls from this number will be immediately accepted. The number will remain on the Whitelist for seven days.</p>
             </div>
+            <div class="icon-card">
+                <img src="./appic_renew.png" alt="Renew Whitelist Number">
+                <h4>Renew Whitelist Number</h4>
+                <p>Tapping this button next to a Whitelist phone number will extend the expiration by seven days.. Calls from this number will continue to be accepted until it expires or is renewed again.</p>
+            </div>
         </div>
 
         <h2>4. Whitelist Section</h2>
         <p>Whitelisted phone numbers bypass call screening and are permitted to ring through:</p>
         <ul>
-            <li><strong>Manual Whitelist Entry:</strong></string> To manually add a phone number to the Whitelist, enter the number in the field and press the "+" button. The number will be whitelisted for seven days. If you would like to keep the number longer than seven days, you must re-enter the number. Long-pressing the number will copy the number to the system clipboard, and you can paste it back into the entry field and press "+" to re-add the number to the Whitelist.</li>
+            <li><strong>Manual Whitelist Entry:</strong> To manually add a phone number to the Whitelist, enter the number in the field and press the "+" button. The number will remain active on the Whitelist for seven days.</li>
+            <li><strong>Wildcard Pattern Matching:</strong> You can use the asterisk (<code>*</code>) character as a wildcard to represent any single digit (for example, <code>(909) 555-****</code> allows all numbers beginning with <code>(909) 555</code>). To prevent overly broad matches, wildcard entries must include at least <strong>3 non-wildcard digits</strong> and have a total length of <strong>7 to 15</strong> digits and wildcards combined.</li>
             <li><strong>System Text Selection:</strong> Highlight any phone number in another app (like Chrome or Messages), tap the context menu, and choose <strong>Add to Whitelist</strong>.</li>
-            <li><strong>Expiration Rule:</strong> Whitelisted numbers remain active for 7 days before automatically expiring, preventing temporary numbers from permanently cluttering your permissions.</li>
+            <li><strong>Expiration &amp; Quick Renewal:</strong> Whitelisted numbers remain active for 7 days before automatically expiring, preventing temporary numbers from permanently cluttering your permissions. To extend an active entry for another 7 days from today, simply tap its <strong>Renew</strong> button.</li>
             <li><strong>Long Press:</strong> A long press on any number in the Whitelist copies it to the system clipboard.</li>
         </ul>
 
