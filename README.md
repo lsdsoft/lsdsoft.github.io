@@ -19,13 +19,14 @@ This repository hosts the official publicly accessible Privacy Policy web page f
 
 The live Privacy Policy generated from this repository can be accessed publicly at:
 
-👉 **`https://lsdsoft.github.io/index.html`**
+👉 **`https://lsdsoft.github.io/privacy.html`**
 
 ---
 
 ## 🛠️ Repository Assets
 
-* `index.html`: The main standalone Privacy Policy HTML page.
+* `index.html`: The main LSD Software landing HTML page.
+* `privacy.html`: The main privacy policy HTML page.
 * `LSD Software Logo.png`: Official branding logo displayed in the header.
 
 ---
